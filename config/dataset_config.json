@@ -1,0 +1,116 @@
+{
+  "dataset": {
+    "file": "career_pred.csv",
+    "rows": 20000,
+    "columns": 39,
+    "target": "Suggested Job Role",
+    "n_classes": 34,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "provenance": "unknown - likely synthetic academic dataset"
+  },
+  "feature_groups": {
+    "numerical": [
+      "Acedamic percentage in Operating Systems",
+      "percentage in Algorithms",
+      "Percentage in Programming Concepts",
+      "Percentage in Software Engineering",
+      "Percentage in Computer Networks",
+      "Percentage in Electronics Subjects",
+      "Percentage in Computer Architecture",
+      "Percentage in Mathematics",
+      "Percentage in Communication skills",
+      "Hours working per day",
+      "Logical quotient rating",
+      "hackathons",
+      "coding skills rating",
+      "public speaking points"
+    ],
+    "binary_yesno": [
+      "can work long time before system?",
+      "self-learning capability?",
+      "Extra-courses did",
+      "talenttests taken?",
+      "olympiads",
+      "Taken inputs from seniors or elders",
+      "interested in games",
+      "worked in teams ever?",
+      "Introvert"
+    ],
+    "binary_other": [
+      "Job/Higher Studies?",
+      "Gentle or Tuff behaviour?",
+      "Management or Technical",
+      "Salary/work",
+      "hard/smart worker"
+    ],
+    "ordinal": [
+      "reading and writing skills",
+      "memory capability score"
+    ],
+    "categorical_multiclass": [
+      "certifications",
+      "workshops",
+      "Interested subjects",
+      "Type of company want to settle in?",
+      "Interested Type of Books"
+    ],
+    "leakage_risk": [
+      "interested career area "
+    ],
+    "excluded": [
+      "In a Realtionship?",
+      "Salary Range Expected"
+    ],
+    "target": [
+      "Suggested Job Role"
+    ]
+  },
+  "target_classes": [
+    "Applications Developer",
+    "Business Intelligence Analyst",
+    "Business Systems Analyst",
+    "CRM Business Analyst",
+    "CRM Technical Developer",
+    "Data Architect",
+    "Database Administrator",
+    "Database Developer",
+    "Database Manager",
+    "Design & UX",
+    "E-Commerce Analyst",
+    "Information Security Analyst",
+    "Information Technology Auditor",
+    "Information Technology Manager",
+    "Mobile Applications Developer",
+    "Network Engineer",
+    "Network Security Administrator",
+    "Network Security Engineer",
+    "Portal Administrator",
+    "Programmer Analyst",
+    "Project Manager",
+    "Quality Assurance Associate",
+    "Software Developer",
+    "Software Engineer",
+    "Software Quality Assurance (QA) / Testing",
+    "Software Systems Engineer",
+    "Solutions Architect",
+    "Systems Analyst",
+    "Systems Security Administrator",
+    "Technical Engineer",
+    "Technical Services/Help Desk/Tech Support",
+    "Technical Support",
+    "UX Designer",
+    "Web Developer"
+  ],
+  "preprocessing_decisions": {
+    "numerical_scaler": "StandardScaler",
+    "categorical_encoder": "OneHotEncoder",
+    "ordinal_mapping": {"poor": 0, "medium": 1, "excellent": 2},
+    "binary_yesno_mapping": {"yes": 1, "no": 0},
+    "split_ratio": {"train": 0.70, "val": 0.15, "test": 0.15},
+    "stratified": true,
+    "class_weights": "balanced",
+    "fit_on": "train_only"
+  }
+}
+

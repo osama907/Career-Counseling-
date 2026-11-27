@@ -1,0 +1,155 @@
+{
+  "dataset_path": "C:\\Users\\Lenovo\\OneDrive\\Desktop\\career-Counseling\\data\\raw\\career_pred.csv",
+  "shape": {
+    "rows": 20000,
+    "cols": 39
+  },
+  "duplicate_rows": 0,
+  "missing_values": 0,
+  "target_col": "Suggested Job Role",
+  "n_target_classes": 34,
+  "target_classes": [
+    "Applications Developer",
+    "Business Intelligence Analyst",
+    "Business Systems Analyst",
+    "CRM Business Analyst",
+    "CRM Technical Developer",
+    "Data Architect",
+    "Database Administrator",
+    "Database Developer",
+    "Database Manager",
+    "Design & UX",
+    "E-Commerce Analyst",
+    "Information Security Analyst",
+    "Information Technology Auditor",
+    "Information Technology Manager",
+    "Mobile Applications Developer",
+    "Network Engineer",
+    "Network Security Administrator",
+    "Network Security Engineer",
+    "Portal Administrator",
+    "Programmer Analyst",
+    "Project Manager",
+    "Quality Assurance Associate",
+    "Software Developer",
+    "Software Engineer",
+    "Software Quality Assurance (QA) / Testing",
+    "Software Systems Engineer",
+    "Solutions Architect",
+    "Systems Analyst",
+    "Systems Security Administrator",
+    "Technical Engineer",
+    "Technical Services/Help Desk/Tech Support",
+    "Technical Support",
+    "UX Designer",
+    "Web Developer"
+  ],
+  "n_numerical_features": 14,
+  "n_categorical_features": 23,
+  "numerical_features": [
+    "Acedamic percentage in Operating Systems",
+    "percentage in Algorithms",
+    "Percentage in Programming Concepts",
+    "Percentage in Software Engineering",
+    "Percentage in Computer Networks",
+    "Percentage in Electronics Subjects",
+    "Percentage in Computer Architecture",
+    "Percentage in Mathematics",
+    "Percentage in Communication skills",
+    "Hours working per day",
+    "Logical quotient rating",
+    "hackathons",
+    "coding skills rating",
+    "public speaking points"
+  ],
+  "categorical_features": [
+    "can work long time before system?",
+    "self-learning capability?",
+    "Extra-courses did",
+    "certifications",
+    "workshops",
+    "talenttests taken?",
+    "olympiads",
+    "reading and writing skills",
+    "memory capability score",
+    "Interested subjects",
+    "interested career area ",
+    "Job/Higher Studies?",
+    "Type of company want to settle in?",
+    "Taken inputs from seniors or elders",
+    "interested in games",
+    "Interested Type of Books",
+    "Salary Range Expected",
+    "Gentle or Tuff behaviour?",
+    "Management or Technical",
+    "Salary/work",
+    "hard/smart worker",
+    "worked in teams ever?",
+    "Introvert"
+  ],
+  "excluded_cols": [
+    "In a Realtionship?"
+  ],
+  "leakage_flags": [
+    {
+      "column": "Percentage in Computer Networks",
+      "keyword": "work"
+    },
+    {
+      "column": "Hours working per day",
+      "keyword": "work"
+    },
+    {
+      "column": "can work long time before system?",
+      "keyword": "work"
+    },
+    {
+      "column": "workshops",
+      "keyword": "work"
+    },
+    {
+      "column": "interested career area ",
+      "keyword": "career"
+    },
+    {
+      "column": "Job/Higher Studies?",
+      "keyword": "job"
+    },
+    {
+      "column": "Salary Range Expected",
+      "keyword": "salary"
+    },
+    {
+      "column": "Salary/work",
+      "keyword": "salary"
+    },
+    {
+      "column": "Salary/work",
+      "keyword": "work"
+    },
+    {
+      "column": "hard/smart worker",
+      "keyword": "work"
+    },
+    {
+      "column": "worked in teams ever?",
+      "keyword": "work"
+    }
+  ],
+  "outlier_report": {
+    "Acedamic percentage in Operating Systems": 0,
+    "percentage in Algorithms": 0,
+    "Percentage in Programming Concepts": 0,
+    "Percentage in Software Engineering": 0,
+    "Percentage in Computer Networks": 0,
+    "Percentage in Electronics Subjects": 0,
+    "Percentage in Computer Architecture": 0,
+    "Percentage in Mathematics": 0,
+    "Percentage in Communication skills": 0,
+    "Hours working per day": 0,
+    "Logical quotient rating": 0,
+    "hackathons": 0,
+    "coding skills rating": 0,
+    "public speaking points": 0
+  }
+}

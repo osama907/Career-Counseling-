@@ -1,0 +1,11 @@
+{
+  "model_name": "Proposed Artificial Neural Network (ANN)",
+  "engine": "keras",
+  "architecture": "Input(98) -> Dense(128) -> Dense(64) -> Dense(32) -> Output(34, Softmax)",
+  "accuracy": 0.023,
+  "top5_accuracy": 0.14433333333333334,
+  "precision_macro": 0.019323109631609568,
+  "recall_macro": 0.024331587351828946,
+  "f1_macro": 0.015895153903902923,
+  "f1_weighted": 0.015323839405718931
+}

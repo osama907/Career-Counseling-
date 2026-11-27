@@ -1,0 +1,266 @@
+{
+  "greeting": {
+    "patterns": [
+      "hello",
+      "hi",
+      "hey",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "hi there",
+      "howdy",
+      "what's up",
+      "greetings",
+      "hiya",
+      "hey there",
+      "how are you",
+      "how are you doing",
+      "how do you do"
+    ],
+    "responses": [
+      "Hello! \ud83d\udc4b I'm your AI Career Counselor. How can I help you today?",
+      "Hi there! Welcome to the Career Counseling System. What can I assist you with?",
+      "Hey! Ready to explore career options? Ask me anything about careers in tech! \ud83d\ude80"
+    ]
+  },
+  "career_recommendation": {
+    "patterns": [
+      "which career is suitable for me",
+      "what career should i choose",
+      "recommend me a career",
+      "suggest a career",
+      "what job is right for me",
+      "career recommendation",
+      "best career for me",
+      "which field should i go into",
+      "what should i become",
+      "career advice",
+      "i need career guidance",
+      "i don't know what career to choose",
+      "help me choose a career",
+      "what is my best career option",
+      "which profession suits me"
+    ],
+    "responses": [
+      "To give you a personalized recommendation, I need to analyze your profile! Please complete the academic assessment if you haven't already. Once done, I can predict your top career matches using our AI model. \ud83c\udfaf",
+      "Great question! Our AI system can recommend careers based on your academic performance, skills, and interests. Have you filled in your assessment yet?"
+    ],
+    "needs_profile": true
+  },
+  "academic_guidance": {
+    "patterns": [
+      "which subjects should i study",
+      "what subjects are important",
+      "academic guidance",
+      "what should i focus on in university",
+      "how important is mathematics",
+      "should i study programming",
+      "what courses matter",
+      "academic performance",
+      "how to improve grades",
+      "study tips for computer science",
+      "what to study for software engineering",
+      "important subjects for it"
+    ],
+    "responses": [
+      "For a strong IT career foundation, focus on: **Mathematics** (algorithms, ML), **Programming** (Python, Java, C++), **Data Structures**, **Computer Networks**, and **Software Engineering** principles. \ud83d\udcda",
+      "Academic performance in core CS subjects strongly influences career paths. High performance in Algorithms and Programming Concepts aligns with Software Engineering roles. Excellence in Networking subjects aligns with Network/Security roles."
+    ]
+  },
+  "skill_development": {
+    "patterns": [
+      "what skills do i need",
+      "how to improve my technical skills",
+      "skills for software engineer",
+      "skills to become a developer",
+      "what skills are needed",
+      "how to become better programmer",
+      "technical skills",
+      "soft skills for it",
+      "what should i learn",
+      "how can i improve myself",
+      "what skills to develop",
+      "coding skills",
+      "communication skills for it",
+      "i am good at mathematics and programming what should i choose"
+    ],
+    "responses": [
+      "Key technical skills for IT careers: **Python**, **Data Structures & Algorithms**, **SQL & Databases**, **Git/Version Control**, **Cloud platforms** (AWS/Azure/GCP), and **Cybersecurity basics**. \ud83d\udcbb",
+      "If you're strong in Mathematics and Programming, careers in **Software Engineering**, **Data Science**, **AI/ML Engineering**, or **Systems Architecture** are great fits! Consider building projects on GitHub to demonstrate your skills."
+    ]
+  },
+  "career_comparison": {
+    "patterns": [
+      "difference between data scientist and ai engineer",
+      "software developer vs software engineer",
+      "what is the difference between",
+      "compare careers",
+      "data analyst vs data scientist",
+      "frontend vs backend developer",
+      "network engineer vs security engineer",
+      "web developer vs software engineer",
+      "which is better",
+      "career comparison"
+    ],
+    "responses": [
+      "Great question! Here's a quick comparison:\n\n**Data Scientist**: Focuses on extracting insights from data using statistics and ML.\n**AI Engineer**: Builds and deploys AI/ML systems at scale in production.\n\nBoth require strong math/programming skills, but AI Engineers focus more on MLOps and system design.",
+      "**Software Developer** typically builds specific applications/features. **Software Engineer** implies a broader role including system design, architecture, and engineering principles. In practice, the titles are often used interchangeably in industry."
+    ]
+  },
+  "university_guidance": {
+    "patterns": [
+      "which university should i choose",
+      "best university for computer science",
+      "online courses university",
+      "higher studies",
+      "masters degree",
+      "phd in computer science",
+      "university admission",
+      "study abroad",
+      "university ranking"
+    ],
+    "responses": [
+      "For higher studies in Computer Science, consider top global programs. However, I cannot provide specific admission requirements or rankings as these change annually. Please refer to official university websites for accurate, up-to-date information. \ud83c\udf93",
+      "Whether to pursue a job or higher studies depends on your goals. Higher studies are valuable for research roles, academia, or specialized fields like AI/ML. Industry experience through internships is equally valuable for practical roles."
+    ]
+  },
+  "job_opportunities": {
+    "patterns": [
+      "what jobs are available",
+      "job market",
+      "job opportunities in it",
+      "is software engineering in demand",
+      "career prospects",
+      "employment rate",
+      "getting a job",
+      "job search tips",
+      "how to find a job",
+      "internship",
+      "fresher jobs"
+    ],
+    "responses": [
+      "The IT job market is broad and growing. Hot areas include: **Cloud Computing**, **Cybersecurity**, **AI/ML**, **Data Engineering**, and **Full-Stack Development**. Note: I cannot provide specific salary statistics or employment rates as these vary by region and time. \ud83d\udcca",
+      "To improve job prospects: build a strong **GitHub portfolio**, earn relevant **certifications** (AWS, Google, Microsoft), participate in **hackathons**, and develop strong **communication skills**."
+    ]
+  },
+  "course_recommendations": {
+    "patterns": [
+      "what courses should i study",
+      "online courses",
+      "certifications to get",
+      "udemy coursera",
+      "free courses",
+      "learning resources",
+      "where to learn programming",
+      "how to learn machine learning",
+      "how to learn cybersecurity",
+      "best certifications",
+      "aws certification",
+      "google certification",
+      "courses for data science"
+    ],
+    "responses": [
+      "Recommended learning paths:\n\u2022 **Python**: Python.org, freeCodeCamp, Codecademy\n\u2022 **Data Science/ML**: Coursera (Andrew Ng's ML Course), fast.ai\n\u2022 **Cybersecurity**: CompTIA Security+, Cybrary, TryHackMe\n\u2022 **Cloud**: AWS Free Tier, Google Cloud Skills Boost\n\u2022 **Web Dev**: The Odin Project, freeCodeCamp\nThese are general recommendations. Always verify course content is current. \ud83d\udcd6"
+    ]
+  },
+  "career_roadmap": {
+    "patterns": [
+      "how to become a software engineer",
+      "how to become an ai engineer",
+      "career roadmap",
+      "roadmap for data scientist",
+      "how to become a web developer",
+      "career path",
+      "steps to become",
+      "how to start a career in",
+      "beginner to advanced",
+      "learning path"
+    ],
+    "responses": [
+      "**Software Engineer Roadmap** (Beginner -> Advanced):\n1\ufe0f\u20e3 Learn a language (Python/Java/C++)\n2\ufe0f\u20e3 Data Structures & Algorithms\n3\ufe0f\u20e3 Build projects (GitHub)\n4\ufe0f\u20e3 Learn Git, Databases, APIs\n5\ufe0f\u20e3 System Design basics\n6\ufe0f\u20e3 Contribute to open source\n7\ufe0f\u20e3 Internship/entry-level position\n\nFor a specific career roadmap, tell me which career you're interested in!"
+    ]
+  },
+  "career_information": {
+    "patterns": [
+      "tell me about software engineer",
+      "what does a data scientist do",
+      "what is a network engineer",
+      "career information",
+      "job description",
+      "what do they do",
+      "responsibilities of",
+      "what is the role of",
+      "explain the career",
+      "what is cybersecurity",
+      "what is data architecture",
+      "what is ux design"
+    ],
+    "responses": [
+      "I have a knowledge base covering all 34 career categories in our system. Which specific career would you like to know about? Just name it and I'll explain their role, responsibilities, required skills, and learning roadmap! \ud83d\uddc2\ufe0f"
+    ]
+  },
+  "weakness_assessment": {
+    "patterns": [
+      "what are my weaknesses",
+      "where am i weak",
+      "how can i improve",
+      "skill gaps",
+      "what skills am i missing",
+      "my weak areas",
+      "areas of improvement",
+      "what do i need to learn"
+    ],
+    "responses": [
+      "To assess your weaknesses and skill gaps, I need to analyze your profile! Please complete the assessment, and I'll generate a personalized **Skill Gap Analysis** showing which areas you should focus on to reach your target career. \ud83d\udcc8"
+    ],
+    "needs_profile": true
+  },
+  "goodbye": {
+    "patterns": [
+      "goodbye",
+      "bye",
+      "see you",
+      "see you later",
+      "exit",
+      "quit",
+      "thanks bye",
+      "thank you goodbye",
+      "farewell",
+      "take care",
+      "that's all",
+      "that's it",
+      "done",
+      "nothing more",
+      "good night"
+    ],
+    "responses": [
+      "Goodbye! Best of luck with your career journey! \ud83c\udf1f",
+      "Take care! Remember, the right career is one that aligns with both your strengths and passions. \ud83d\udc4b",
+      "Farewell! Keep learning and growing. Feel free to come back anytime! \ud83d\ude80"
+    ]
+  },
+  "thanks": {
+    "patterns": [
+      "thank you",
+      "thanks",
+      "thank you so much",
+      "thanks a lot",
+      "that helped",
+      "great help",
+      "appreciated",
+      "very helpful"
+    ],
+    "responses": [
+      "You're welcome! Happy to help! \ud83d\ude0a",
+      "Glad I could assist! Anything else you'd like to know?",
+      "My pleasure! Is there anything else I can help you with?"
+    ]
+  },
+  "unknown": {
+    "patterns": [],
+    "responses": [
+      "I'm specialized in career counseling for IT professionals. I can help with: career recommendations, skill development, course suggestions, career roadmaps, and career information. What would you like to know?",
+      "I didn't quite understand that. Could you rephrase? I'm here to help with career guidance, skill development, and academic planning."
+    ]
+  }
+}

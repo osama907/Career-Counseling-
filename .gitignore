@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Local DB
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+node_modules/
+npm-debug.log*
+
+# Large model binary (>100MB GitHub limit; regenerate via src/models/baseline_models.py)
+models/saved/random_forest.pkl
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

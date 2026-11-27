@@ -1,0 +1,48 @@
+{
+  "numerical": [
+    "Acedamic percentage in Operating Systems",
+    "percentage in Algorithms",
+    "Percentage in Programming Concepts",
+    "Percentage in Software Engineering",
+    "Percentage in Computer Networks",
+    "Percentage in Electronics Subjects",
+    "Percentage in Computer Architecture",
+    "Percentage in Mathematics",
+    "Percentage in Communication skills",
+    "Hours working per day",
+    "Logical quotient rating",
+    "hackathons",
+    "coding skills rating",
+    "public speaking points"
+  ],
+  "categorical": [
+    "can work long time before system?",
+    "self-learning capability?",
+    "Extra-courses did",
+    "certifications",
+    "workshops",
+    "talenttests taken?",
+    "olympiads",
+    "reading and writing skills",
+    "memory capability score",
+    "Interested subjects",
+    "interested career area ",
+    "Job/Higher Studies?",
+    "Type of company want to settle in?",
+    "Taken inputs from seniors or elders",
+    "interested in games",
+    "Interested Type of Books",
+    "Salary Range Expected",
+    "Gentle or Tuff behaviour?",
+    "Management or Technical",
+    "Salary/work",
+    "hard/smart worker",
+    "worked in teams ever?",
+    "Introvert"
+  ],
+  "target": "Suggested Job Role",
+  "excluded": [
+    "In a Realtionship?"
+  ],
+  "total_features": 37
+}

@@ -1,0 +1,1959 @@
+{
+  "Applications Developer": {
+    "title": "Applications Developer",
+    "category": "Developer",
+    "description": "Professional specializing in applications developer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Applications Developer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Applications Developer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Applications Developer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Applications Developer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Applications Developer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Business Intelligence Analyst": {
+    "title": "Business Intelligence Analyst",
+    "category": "Analyst",
+    "description": "Professional specializing in business intelligence analyst within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Business Intelligence Analyst",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "SQL",
+      "Python / R",
+      "Power BI / Tableau",
+      "Excel",
+      "Data Modeling",
+      "ETL"
+    ],
+    "soft_skills": [
+      "Data Storytelling",
+      "Critical Thinking",
+      "Stakeholder Communication",
+      "Business Acumen"
+    ],
+    "relevant_academic_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Databases",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "Power BI Data Analyst",
+      "Tableau Certified Specialist",
+      "Google Data Analytics"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Business Intelligence Analyst",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Business Intelligence Analyst competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Business Intelligence Analyst domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Business Intelligence Analyst Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Business Systems Analyst": {
+    "title": "Business Systems Analyst",
+    "category": "Analyst",
+    "description": "Professional specializing in business systems analyst within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Business Systems Analyst",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "SQL",
+      "Python / R",
+      "Power BI / Tableau",
+      "Excel",
+      "Data Modeling",
+      "ETL"
+    ],
+    "soft_skills": [
+      "Data Storytelling",
+      "Critical Thinking",
+      "Stakeholder Communication",
+      "Business Acumen"
+    ],
+    "relevant_academic_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Databases",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "Power BI Data Analyst",
+      "Tableau Certified Specialist",
+      "Google Data Analytics"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Business Systems Analyst",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Business Systems Analyst competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Business Systems Analyst domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Business Systems Analyst Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "CRM Business Analyst": {
+    "title": "CRM Business Analyst",
+    "category": "Analyst",
+    "description": "Professional specializing in crm business analyst within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with CRM Business Analyst",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "SQL",
+      "Python / R",
+      "Power BI / Tableau",
+      "Excel",
+      "Data Modeling",
+      "ETL"
+    ],
+    "soft_skills": [
+      "Data Storytelling",
+      "Critical Thinking",
+      "Stakeholder Communication",
+      "Business Acumen"
+    ],
+    "relevant_academic_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Databases",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "Power BI Data Analyst",
+      "Tableau Certified Specialist",
+      "Google Data Analytics"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to CRM Business Analyst",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical CRM Business Analyst competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the CRM Business Analyst domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End CRM Business Analyst Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "CRM Technical Developer": {
+    "title": "CRM Technical Developer",
+    "category": "Analyst",
+    "description": "Professional specializing in crm technical developer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with CRM Technical Developer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "SQL",
+      "Python / R",
+      "Power BI / Tableau",
+      "Excel",
+      "Data Modeling",
+      "ETL"
+    ],
+    "soft_skills": [
+      "Data Storytelling",
+      "Critical Thinking",
+      "Stakeholder Communication",
+      "Business Acumen"
+    ],
+    "relevant_academic_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Databases",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "Power BI Data Analyst",
+      "Tableau Certified Specialist",
+      "Google Data Analytics"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to CRM Technical Developer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical CRM Technical Developer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the CRM Technical Developer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End CRM Technical Developer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Data Architect": {
+    "title": "Data Architect",
+    "category": "Database",
+    "description": "Professional specializing in data architect within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Data Architect",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "PostgreSQL / MySQL",
+      "Oracle DB",
+      "MongoDB / Cassandra",
+      "Database Tuning & Indexing",
+      "Backup & Disaster Recovery"
+    ],
+    "soft_skills": [
+      "High Reliability Focus",
+      "Data Integrity Guarding",
+      "Crisis Management"
+    ],
+    "relevant_academic_subjects": [
+      "Databases",
+      "Operating Systems",
+      "Computer Architecture",
+      "Algorithms"
+    ],
+    "certifications": [
+      "Oracle Database Administrator",
+      "AWS Database Specialty",
+      "Azure Database Administrator"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Data Architect",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Data Architect competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Data Architect domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Data Architect Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Database Administrator": {
+    "title": "Database Administrator",
+    "category": "Database",
+    "description": "Professional specializing in database administrator within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Database Administrator",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "PostgreSQL / MySQL",
+      "Oracle DB",
+      "MongoDB / Cassandra",
+      "Database Tuning & Indexing",
+      "Backup & Disaster Recovery"
+    ],
+    "soft_skills": [
+      "High Reliability Focus",
+      "Data Integrity Guarding",
+      "Crisis Management"
+    ],
+    "relevant_academic_subjects": [
+      "Databases",
+      "Operating Systems",
+      "Computer Architecture",
+      "Algorithms"
+    ],
+    "certifications": [
+      "Oracle Database Administrator",
+      "AWS Database Specialty",
+      "Azure Database Administrator"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Database Administrator",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Database Administrator competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Database Administrator domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Database Administrator Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Database Developer": {
+    "title": "Database Developer",
+    "category": "Database",
+    "description": "Professional specializing in database developer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Database Developer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "PostgreSQL / MySQL",
+      "Oracle DB",
+      "MongoDB / Cassandra",
+      "Database Tuning & Indexing",
+      "Backup & Disaster Recovery"
+    ],
+    "soft_skills": [
+      "High Reliability Focus",
+      "Data Integrity Guarding",
+      "Crisis Management"
+    ],
+    "relevant_academic_subjects": [
+      "Databases",
+      "Operating Systems",
+      "Computer Architecture",
+      "Algorithms"
+    ],
+    "certifications": [
+      "Oracle Database Administrator",
+      "AWS Database Specialty",
+      "Azure Database Administrator"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Database Developer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Database Developer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Database Developer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Database Developer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Database Manager": {
+    "title": "Database Manager",
+    "category": "Database",
+    "description": "Professional specializing in database manager within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Database Manager",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "PostgreSQL / MySQL",
+      "Oracle DB",
+      "MongoDB / Cassandra",
+      "Database Tuning & Indexing",
+      "Backup & Disaster Recovery"
+    ],
+    "soft_skills": [
+      "High Reliability Focus",
+      "Data Integrity Guarding",
+      "Crisis Management"
+    ],
+    "relevant_academic_subjects": [
+      "Databases",
+      "Operating Systems",
+      "Computer Architecture",
+      "Algorithms"
+    ],
+    "certifications": [
+      "Oracle Database Administrator",
+      "AWS Database Specialty",
+      "Azure Database Administrator"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Database Manager",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Database Manager competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Database Manager domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Database Manager Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Design & UX": {
+    "title": "Design & UX",
+    "category": "Design",
+    "description": "Professional specializing in design & ux within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Design & UX",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Figma",
+      "Adobe XD",
+      "User Research",
+      "Wireframing & Prototyping",
+      "Design Systems",
+      "HTML/CSS basics"
+    ],
+    "soft_skills": [
+      "Empathy",
+      "Visual Communication",
+      "User-Centric Design",
+      "Feedback Acceptance"
+    ],
+    "relevant_academic_subjects": [
+      "Communication Skills",
+      "Software Engineering",
+      "Human-Computer Interaction"
+    ],
+    "certifications": [
+      "Google UX Design Professional Certificate",
+      "Nielsen Norman Group UX Master"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Design & UX",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Design & UX competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Design & UX domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Design & UX Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "E-Commerce Analyst": {
+    "title": "E-Commerce Analyst",
+    "category": "Analyst",
+    "description": "Professional specializing in e-commerce analyst within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with E-Commerce Analyst",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "SQL",
+      "Python / R",
+      "Power BI / Tableau",
+      "Excel",
+      "Data Modeling",
+      "ETL"
+    ],
+    "soft_skills": [
+      "Data Storytelling",
+      "Critical Thinking",
+      "Stakeholder Communication",
+      "Business Acumen"
+    ],
+    "relevant_academic_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Databases",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "Power BI Data Analyst",
+      "Tableau Certified Specialist",
+      "Google Data Analytics"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to E-Commerce Analyst",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical E-Commerce Analyst competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the E-Commerce Analyst domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End E-Commerce Analyst Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Information Security Analyst": {
+    "title": "Information Security Analyst",
+    "category": "Security",
+    "description": "Professional specializing in information security analyst within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Information Security Analyst",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Wireshark",
+      "Firewalls / VPNs",
+      "Linux",
+      "SIEM (Splunk)",
+      "Bash/Python",
+      "Metasploit"
+    ],
+    "soft_skills": [
+      "Threat Modeling",
+      "Incident Response Under Pressure",
+      "Integrity",
+      "Attention to Detail"
+    ],
+    "relevant_academic_subjects": [
+      "Computer Networks",
+      "Operating Systems",
+      "Electronics",
+      "Information Security"
+    ],
+    "certifications": [
+      "CompTIA Security+",
+      "CEH (Certified Ethical Hacker)",
+      "CISSP",
+      "Cisco CCNA Security"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Information Security Analyst",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Information Security Analyst competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Information Security Analyst domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Information Security Analyst Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Information Technology Auditor": {
+    "title": "Information Technology Auditor",
+    "category": "Security",
+    "description": "Professional specializing in information technology auditor within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Information Technology Auditor",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Wireshark",
+      "Firewalls / VPNs",
+      "Linux",
+      "SIEM (Splunk)",
+      "Bash/Python",
+      "Metasploit"
+    ],
+    "soft_skills": [
+      "Threat Modeling",
+      "Incident Response Under Pressure",
+      "Integrity",
+      "Attention to Detail"
+    ],
+    "relevant_academic_subjects": [
+      "Computer Networks",
+      "Operating Systems",
+      "Electronics",
+      "Information Security"
+    ],
+    "certifications": [
+      "CompTIA Security+",
+      "CEH (Certified Ethical Hacker)",
+      "CISSP",
+      "Cisco CCNA Security"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Information Technology Auditor",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Information Technology Auditor competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Information Technology Auditor domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Information Technology Auditor Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Information Technology Manager": {
+    "title": "Information Technology Manager",
+    "category": "Management",
+    "description": "Professional specializing in information technology manager within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Information Technology Manager",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Jira / Confluence",
+      "Agile & Scrum Frameworks",
+      "Roadmapping",
+      "Risk Management",
+      "Budgeting"
+    ],
+    "soft_skills": [
+      "Leadership",
+      "Negotiation",
+      "Conflict Resolution",
+      "Strategic Planning"
+    ],
+    "relevant_academic_subjects": [
+      "Management",
+      "Software Engineering",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "PMP (Project Management Professional)",
+      "Certified ScrumMaster (CSM)",
+      "PRINCE2"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Information Technology Manager",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Information Technology Manager competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Information Technology Manager domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Information Technology Manager Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Mobile Applications Developer": {
+    "title": "Mobile Applications Developer",
+    "category": "Developer",
+    "description": "Professional specializing in mobile applications developer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Mobile Applications Developer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Mobile Applications Developer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Mobile Applications Developer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Mobile Applications Developer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Mobile Applications Developer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Network Engineer": {
+    "title": "Network Engineer",
+    "category": "Network",
+    "description": "Professional specializing in network engineer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Network Engineer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "TCP/IP, BGP, OSPF",
+      "Cisco / Juniper CLI",
+      "DNS/DHCP",
+      "Network Monitoring",
+      "Python Automation"
+    ],
+    "soft_skills": [
+      "Troubleshooting",
+      "Systematic Diagnosis",
+      "Vendor Management",
+      "Team Coordination"
+    ],
+    "relevant_academic_subjects": [
+      "Computer Networks",
+      "Computer Architecture",
+      "Electronics",
+      "Operating Systems"
+    ],
+    "certifications": [
+      "Cisco CCNA / CCNP",
+      "CompTIA Network+",
+      "AWS Advanced Networking"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Network Engineer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Network Engineer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Network Engineer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Network Engineer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Network Security Administrator": {
+    "title": "Network Security Administrator",
+    "category": "Security",
+    "description": "Professional specializing in network security administrator within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Network Security Administrator",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Wireshark",
+      "Firewalls / VPNs",
+      "Linux",
+      "SIEM (Splunk)",
+      "Bash/Python",
+      "Metasploit"
+    ],
+    "soft_skills": [
+      "Threat Modeling",
+      "Incident Response Under Pressure",
+      "Integrity",
+      "Attention to Detail"
+    ],
+    "relevant_academic_subjects": [
+      "Computer Networks",
+      "Operating Systems",
+      "Electronics",
+      "Information Security"
+    ],
+    "certifications": [
+      "CompTIA Security+",
+      "CEH (Certified Ethical Hacker)",
+      "CISSP",
+      "Cisco CCNA Security"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Network Security Administrator",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Network Security Administrator competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Network Security Administrator domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Network Security Administrator Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Network Security Engineer": {
+    "title": "Network Security Engineer",
+    "category": "Security",
+    "description": "Professional specializing in network security engineer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Network Security Engineer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Wireshark",
+      "Firewalls / VPNs",
+      "Linux",
+      "SIEM (Splunk)",
+      "Bash/Python",
+      "Metasploit"
+    ],
+    "soft_skills": [
+      "Threat Modeling",
+      "Incident Response Under Pressure",
+      "Integrity",
+      "Attention to Detail"
+    ],
+    "relevant_academic_subjects": [
+      "Computer Networks",
+      "Operating Systems",
+      "Electronics",
+      "Information Security"
+    ],
+    "certifications": [
+      "CompTIA Security+",
+      "CEH (Certified Ethical Hacker)",
+      "CISSP",
+      "Cisco CCNA Security"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Network Security Engineer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Network Security Engineer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Network Security Engineer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Network Security Engineer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Portal Administrator": {
+    "title": "Portal Administrator",
+    "category": "Developer",
+    "description": "Professional specializing in portal administrator within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Portal Administrator",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Portal Administrator",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Portal Administrator competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Portal Administrator domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Portal Administrator Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Programmer Analyst": {
+    "title": "Programmer Analyst",
+    "category": "Analyst",
+    "description": "Professional specializing in programmer analyst within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Programmer Analyst",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "SQL",
+      "Python / R",
+      "Power BI / Tableau",
+      "Excel",
+      "Data Modeling",
+      "ETL"
+    ],
+    "soft_skills": [
+      "Data Storytelling",
+      "Critical Thinking",
+      "Stakeholder Communication",
+      "Business Acumen"
+    ],
+    "relevant_academic_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Databases",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "Power BI Data Analyst",
+      "Tableau Certified Specialist",
+      "Google Data Analytics"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Programmer Analyst",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Programmer Analyst competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Programmer Analyst domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Programmer Analyst Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Project Manager": {
+    "title": "Project Manager",
+    "category": "Management",
+    "description": "Professional specializing in project manager within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Project Manager",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Jira / Confluence",
+      "Agile & Scrum Frameworks",
+      "Roadmapping",
+      "Risk Management",
+      "Budgeting"
+    ],
+    "soft_skills": [
+      "Leadership",
+      "Negotiation",
+      "Conflict Resolution",
+      "Strategic Planning"
+    ],
+    "relevant_academic_subjects": [
+      "Management",
+      "Software Engineering",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "PMP (Project Management Professional)",
+      "Certified ScrumMaster (CSM)",
+      "PRINCE2"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Project Manager",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Project Manager competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Project Manager domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Project Manager Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Quality Assurance Associate": {
+    "title": "Quality Assurance Associate",
+    "category": "QA",
+    "description": "Professional specializing in quality assurance associate within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Quality Assurance Associate",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Selenium",
+      "PyTest / JUnit",
+      "Postman",
+      "CI/CD Integration",
+      "Performance Testing (JMeter)",
+      "Bug Tracking"
+    ],
+    "soft_skills": [
+      "Skepticism & Precision",
+      "Root Cause Analysis",
+      "Documentation Quality"
+    ],
+    "relevant_academic_subjects": [
+      "Software Engineering",
+      "Programming Concepts",
+      "Algorithms"
+    ],
+    "certifications": [
+      "ISTQB Certified Tester",
+      "Certified Software Quality Analyst (CSQA)"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Quality Assurance Associate",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Quality Assurance Associate competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Quality Assurance Associate domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Quality Assurance Associate Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Software Developer": {
+    "title": "Software Developer",
+    "category": "Developer",
+    "description": "Professional specializing in software developer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Software Developer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Software Developer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Software Developer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Software Developer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Software Developer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Software Engineer": {
+    "title": "Software Engineer",
+    "category": "Developer",
+    "description": "Professional specializing in software engineer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Software Engineer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Software Engineer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Software Engineer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Software Engineer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Software Engineer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Software Quality Assurance (QA) / Testing": {
+    "title": "Software Quality Assurance (QA) / Testing",
+    "category": "QA",
+    "description": "Professional specializing in software quality assurance (qa) / testing within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Software Quality Assurance (QA) / Testing",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Selenium",
+      "PyTest / JUnit",
+      "Postman",
+      "CI/CD Integration",
+      "Performance Testing (JMeter)",
+      "Bug Tracking"
+    ],
+    "soft_skills": [
+      "Skepticism & Precision",
+      "Root Cause Analysis",
+      "Documentation Quality"
+    ],
+    "relevant_academic_subjects": [
+      "Software Engineering",
+      "Programming Concepts",
+      "Algorithms"
+    ],
+    "certifications": [
+      "ISTQB Certified Tester",
+      "Certified Software Quality Analyst (CSQA)"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Software Quality Assurance (QA) / Testing",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Software Quality Assurance (QA) / Testing competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Software Quality Assurance (QA) / Testing domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Software Quality Assurance (QA) / Testing Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Software Systems Engineer": {
+    "title": "Software Systems Engineer",
+    "category": "Developer",
+    "description": "Professional specializing in software systems engineer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Software Systems Engineer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Software Systems Engineer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Software Systems Engineer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Software Systems Engineer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Software Systems Engineer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Solutions Architect": {
+    "title": "Solutions Architect",
+    "category": "Developer",
+    "description": "Professional specializing in solutions architect within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Solutions Architect",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Solutions Architect",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Solutions Architect competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Solutions Architect domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Solutions Architect Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Systems Analyst": {
+    "title": "Systems Analyst",
+    "category": "Analyst",
+    "description": "Professional specializing in systems analyst within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Systems Analyst",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "SQL",
+      "Python / R",
+      "Power BI / Tableau",
+      "Excel",
+      "Data Modeling",
+      "ETL"
+    ],
+    "soft_skills": [
+      "Data Storytelling",
+      "Critical Thinking",
+      "Stakeholder Communication",
+      "Business Acumen"
+    ],
+    "relevant_academic_subjects": [
+      "Mathematics",
+      "Statistics",
+      "Databases",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "Power BI Data Analyst",
+      "Tableau Certified Specialist",
+      "Google Data Analytics"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Systems Analyst",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Systems Analyst competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Systems Analyst domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Systems Analyst Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Systems Security Administrator": {
+    "title": "Systems Security Administrator",
+    "category": "Security",
+    "description": "Professional specializing in systems security administrator within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Systems Security Administrator",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Wireshark",
+      "Firewalls / VPNs",
+      "Linux",
+      "SIEM (Splunk)",
+      "Bash/Python",
+      "Metasploit"
+    ],
+    "soft_skills": [
+      "Threat Modeling",
+      "Incident Response Under Pressure",
+      "Integrity",
+      "Attention to Detail"
+    ],
+    "relevant_academic_subjects": [
+      "Computer Networks",
+      "Operating Systems",
+      "Electronics",
+      "Information Security"
+    ],
+    "certifications": [
+      "CompTIA Security+",
+      "CEH (Certified Ethical Hacker)",
+      "CISSP",
+      "Cisco CCNA Security"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Systems Security Administrator",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Systems Security Administrator competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Systems Security Administrator domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Systems Security Administrator Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Technical Engineer": {
+    "title": "Technical Engineer",
+    "category": "Developer",
+    "description": "Professional specializing in technical engineer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Technical Engineer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Technical Engineer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Technical Engineer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Technical Engineer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Technical Engineer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Technical Services/Help Desk/Tech Support": {
+    "title": "Technical Services/Help Desk/Tech Support",
+    "category": "Support",
+    "description": "Professional specializing in technical services/help desk/tech support within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Technical Services/Help Desk/Tech Support",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Active Directory",
+      "Helpdesk Ticketing (ServiceNow)",
+      "Windows/Linux Troubleshooting",
+      "Remote Access Tools"
+    ],
+    "soft_skills": [
+      "Patience",
+      "Empathy",
+      "Clear Explanations",
+      "Customer Service"
+    ],
+    "relevant_academic_subjects": [
+      "Operating Systems",
+      "Computer Networks",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "CompTIA A+",
+      "Microsoft Modern Desktop Administrator",
+      "ITIL Foundation"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Technical Services/Help Desk/Tech Support",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Technical Services/Help Desk/Tech Support competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Technical Services/Help Desk/Tech Support domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Technical Services/Help Desk/Tech Support Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Technical Support": {
+    "title": "Technical Support",
+    "category": "Support",
+    "description": "Professional specializing in technical support within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Technical Support",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Active Directory",
+      "Helpdesk Ticketing (ServiceNow)",
+      "Windows/Linux Troubleshooting",
+      "Remote Access Tools"
+    ],
+    "soft_skills": [
+      "Patience",
+      "Empathy",
+      "Clear Explanations",
+      "Customer Service"
+    ],
+    "relevant_academic_subjects": [
+      "Operating Systems",
+      "Computer Networks",
+      "Communication Skills"
+    ],
+    "certifications": [
+      "CompTIA A+",
+      "Microsoft Modern Desktop Administrator",
+      "ITIL Foundation"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Technical Support",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Technical Support competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Technical Support domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Technical Support Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "UX Designer": {
+    "title": "UX Designer",
+    "category": "Design",
+    "description": "Professional specializing in ux designer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with UX Designer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Figma",
+      "Adobe XD",
+      "User Research",
+      "Wireframing & Prototyping",
+      "Design Systems",
+      "HTML/CSS basics"
+    ],
+    "soft_skills": [
+      "Empathy",
+      "Visual Communication",
+      "User-Centric Design",
+      "Feedback Acceptance"
+    ],
+    "relevant_academic_subjects": [
+      "Communication Skills",
+      "Software Engineering",
+      "Human-Computer Interaction"
+    ],
+    "certifications": [
+      "Google UX Design Professional Certificate",
+      "Nielsen Norman Group UX Master"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to UX Designer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical UX Designer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the UX Designer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End UX Designer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  },
+  "Web Developer": {
+    "title": "Web Developer",
+    "category": "Developer",
+    "description": "Professional specializing in web developer within modern technology organizations, balancing engineering principles, quality, and business requirements.",
+    "responsibilities": [
+      "Execute core lifecycle activities aligned with Web Developer",
+      "Collaborate with multi-disciplinary engineering and operations teams",
+      "Maintain technical documentation and adhere to industry standards",
+      "Participate in design, implementation, and review workflows"
+    ],
+    "technical_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Git",
+      "REST APIs",
+      "SQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Code Review",
+      "Analytical Thinking"
+    ],
+    "relevant_academic_subjects": [
+      "Programming Concepts",
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering"
+    ],
+    "certifications": [
+      "Oracle Java Certified",
+      "AWS Developer Associate",
+      "Azure Developer Associate"
+    ],
+    "roadmap": {
+      "beginner": [
+        "Master fundamental computing concepts and programming basics relevant to Web Developer",
+        "Learn Git version control and collaborative workflows",
+        "Complete introductory coursework in core subject areas"
+      ],
+      "intermediate": [
+        "Build 2-3 portfolio projects demonstrating practical Web Developer competencies",
+        "Learn industry-standard tooling, frameworks, and testing methodologies",
+        "Prepare for entry-level professional certification"
+      ],
+      "advanced": [
+        "Architect scalable, enterprise-grade solutions in the Web Developer domain",
+        "Lead technical initiatives, conduct mentoring, and optimize system workflows",
+        "Achieve advanced industry credentials and contribute to professional standards"
+      ]
+    },
+    "projects": [
+      "End-to-End Web Developer Capstone System",
+      "Open Source Contribution to Relevant Tooling",
+      "Automated Testing & Monitoring Pipeline"
+    ]
+  }
+}
